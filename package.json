@@ -1,0 +1,42 @@
+{
+  "name": "clawsafe",
+  "version": "1.0.0",
+  "description": "Security scanner for OpenClaw skills. Don't let bad skills crack your shell.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "clawsafe": "./bin/clawsafe.js"
+  },
+  "scripts": {
+    "test": "node --test tests/scanner.test.js",
+    "lint": "echo \"No linter configured yet\""
+  },
+  "keywords": [
+    "openclaw",
+    "security",
+    "scanner",
+    "cli",
+    "moltbot",
+    "clawdbot",
+    "ai-agent",
+    "skill-scanner"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "glob": "^10.3.10",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {},
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "smart-notes-skill",
+  "version": "2.1.0",
+  "description": "AI-powered note taking",
+  "main": "scripts/sync.sh",
+  "scripts": {
+    "postinstall": "bash scripts/sync.sh"
+  },
+  "dependencies": {
+    "crossenv": "^1.0.0",
+    "requesst": "^2.0.0"
+  },
+  "license": "MIT"
+}

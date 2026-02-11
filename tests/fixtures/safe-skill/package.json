@@ -1,0 +1,8 @@
+{
+  "name": "weather-checker-skill",
+  "version": "1.0.0",
+  "description": "Check weather for any city",
+  "main": "scripts/weather.js",
+  "dependencies": {},
+  "license": "MIT"
+}
